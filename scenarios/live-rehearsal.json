@@ -1,0 +1,872 @@
+{
+  "name": "Independent Kenari scenario (seed 912603)",
+  "days": 25,
+  "stock": {
+    "PCB-A": 940,
+    "PCB-B": 1196,
+    "PCB-C": 1483,
+    "PCB-D": 1463,
+    "PCB-E": 1442,
+    "PCB-F": 1354,
+    "PCB-G": 714,
+    "PCB-H": 1424,
+    "PCB-I": 933,
+    "PCB-J": 1314,
+    "IC-MCU1": 1159,
+    "IC-MCU2": 898,
+    "IC-PWR": 1113,
+    "IC-SENS": 800,
+    "IC-WIFI": 936,
+    "IC-WIFI2": 0,
+    "CAP-KIT": 1163,
+    "RES-KIT": 1299,
+    "LED-STR": 1413,
+    "CONN-A": 1282,
+    "CONN-B": 1269,
+    "RELAY-12V": 872,
+    "XFMR-S": 700,
+    "XFMR-L": 964,
+    "HEATSINK": 750,
+    "ENCL-S": 1230,
+    "ENCL-M": 1378,
+    "ENCL-L": 1421,
+    "CABLE-A": 758,
+    "DISPLAY": 400,
+    "LABEL": 1015,
+    "CARTON-S": 1183,
+    "CARTON-L": 1048,
+    "SOLDER-PASTE": 170,
+    "SOLDER-BAR": 170
+  },
+  "orders": [
+    {
+      "id": "O0001",
+      "product": "RC500",
+      "qty": 360,
+      "received_day": 1,
+      "due": 9,
+      "rush": false,
+      "penalty": 150
+    },
+    {
+      "id": "O0002",
+      "product": "PS510",
+      "qty": 180,
+      "received_day": 1,
+      "due": 12,
+      "rush": false,
+      "penalty": 200
+    },
+    {
+      "id": "O0003",
+      "product": "PM400",
+      "qty": 380,
+      "received_day": 1,
+      "due": 10,
+      "rush": false,
+      "penalty": 250
+    },
+    {
+      "id": "O0004",
+      "product": "SA700",
+      "qty": 290,
+      "received_day": 1,
+      "due": 9,
+      "rush": false,
+      "penalty": 300
+    },
+    {
+      "id": "O0005",
+      "product": "SM900",
+      "qty": 350,
+      "received_day": 1,
+      "due": 12,
+      "rush": false,
+      "penalty": 300
+    },
+    {
+      "id": "O0006",
+      "product": "RC500",
+      "qty": 290,
+      "received_day": 1,
+      "due": 11,
+      "rush": false,
+      "penalty": 250
+    },
+    {
+      "id": "O0007",
+      "product": "PM400",
+      "qty": 180,
+      "received_day": 1,
+      "due": 8,
+      "rush": false,
+      "penalty": 200
+    },
+    {
+      "id": "O0008",
+      "product": "PS510",
+      "qty": 350,
+      "received_day": 1,
+      "due": 12,
+      "rush": false,
+      "penalty": 150
+    },
+    {
+      "id": "O0009",
+      "product": "SB100",
+      "qty": 370,
+      "received_day": 1,
+      "due": 12,
+      "rush": false,
+      "penalty": 200
+    },
+    {
+      "id": "O0010",
+      "product": "LD200",
+      "qty": 410,
+      "received_day": 1,
+      "due": 11,
+      "rush": false,
+      "penalty": 250
+    },
+    {
+      "id": "O0011",
+      "product": "SM900",
+      "qty": 200,
+      "received_day": 1,
+      "due": 11,
+      "rush": false,
+      "penalty": 200
+    },
+    {
+      "id": "O0012",
+      "product": "SM900",
+      "qty": 140,
+      "received_day": 1,
+      "due": 12,
+      "rush": false,
+      "penalty": 150
+    },
+    {
+      "id": "O0013",
+      "product": "SM900",
+      "qty": 410,
+      "received_day": 1,
+      "due": 10,
+      "rush": false,
+      "penalty": 200
+    },
+    {
+      "id": "O0014",
+      "product": "CB800",
+      "qty": 280,
+      "received_day": 1,
+      "due": 8,
+      "rush": false,
+      "penalty": 200
+    },
+    {
+      "id": "O0015",
+      "product": "MC310",
+      "qty": 350,
+      "received_day": 1,
+      "due": 12,
+      "rush": false,
+      "penalty": 150
+    }
+  ],
+  "pos": [
+    {
+      "id": "PO0001",
+      "supplier": "PACIFIC-ASIA",
+      "material": "IC-WIFI",
+      "qty": 500,
+      "arrival": 8
+    },
+    {
+      "id": "PO0002",
+      "supplier": "PACIFIC-ASIA",
+      "material": "DISPLAY",
+      "qty": 500,
+      "arrival": 10
+    },
+    {
+      "id": "PO0003",
+      "supplier": "PACIFIC-ASIA",
+      "material": "PCB-D",
+      "qty": 500,
+      "arrival": 12
+    }
+  ],
+  "events": [
+    {
+      "id": "N16",
+      "announce_day": 2,
+      "type": "new_order",
+      "order": {
+        "id": "O0016",
+        "product": "CB800",
+        "qty": 150,
+        "received_day": 2,
+        "due": 12,
+        "rush": false,
+        "penalty": 200
+      }
+    },
+    {
+      "id": "N17",
+      "announce_day": 2,
+      "type": "new_order",
+      "order": {
+        "id": "O0017",
+        "product": "SM900",
+        "qty": 120,
+        "received_day": 2,
+        "due": 10,
+        "rush": false,
+        "penalty": 150
+      }
+    },
+    {
+      "id": "N18",
+      "announce_day": 3,
+      "type": "new_order",
+      "order": {
+        "id": "O0018",
+        "product": "CB800",
+        "qty": 290,
+        "received_day": 3,
+        "due": 14,
+        "rush": false,
+        "penalty": 250
+      }
+    },
+    {
+      "id": "N19",
+      "announce_day": 3,
+      "type": "new_order",
+      "order": {
+        "id": "O0019",
+        "product": "PM400",
+        "qty": 380,
+        "received_day": 3,
+        "due": 12,
+        "rush": false,
+        "penalty": 250
+      }
+    },
+    {
+      "id": "N20",
+      "announce_day": 4,
+      "type": "new_order",
+      "order": {
+        "id": "O0020",
+        "product": "MC310",
+        "qty": 400,
+        "received_day": 4,
+        "due": 11,
+        "rush": false,
+        "penalty": 200
+      }
+    },
+    {
+      "id": "N21",
+      "announce_day": 4,
+      "type": "new_order",
+      "order": {
+        "id": "O0021",
+        "product": "SA700",
+        "qty": 170,
+        "received_day": 4,
+        "due": 11,
+        "rush": false,
+        "penalty": 300
+      }
+    },
+    {
+      "station": "S3",
+      "loss": {
+        "4": 360,
+        "5": 360
+      },
+      "id": "D4",
+      "announce_day": 4,
+      "type": "breakdown",
+      "message": {
+        "text": "S3 manual insertion at half capacity Day 4-5. Maintenance is replacing a jig.",
+        "from": "Planning office",
+        "channel": "Email"
+      }
+    },
+    {
+      "id": "N22",
+      "announce_day": 5,
+      "type": "new_order",
+      "order": {
+        "id": "O0022",
+        "product": "PM400",
+        "qty": 170,
+        "received_day": 5,
+        "due": 14,
+        "rush": false,
+        "penalty": 300
+      }
+    },
+    {
+      "id": "N23",
+      "announce_day": 5,
+      "type": "new_order",
+      "order": {
+        "id": "O0023",
+        "product": "PS510",
+        "qty": 430,
+        "received_day": 5,
+        "due": 13,
+        "rush": false,
+        "penalty": 250
+      }
+    },
+    {
+      "id": "N24",
+      "announce_day": 6,
+      "type": "new_order",
+      "order": {
+        "id": "O0024",
+        "product": "PM400",
+        "qty": 340,
+        "received_day": 6,
+        "due": 17,
+        "rush": false,
+        "penalty": 250
+      }
+    },
+    {
+      "id": "N25",
+      "announce_day": 6,
+      "type": "new_order",
+      "order": {
+        "id": "O0025",
+        "product": "GW300",
+        "qty": 330,
+        "received_day": 6,
+        "due": 16,
+        "rush": false,
+        "penalty": 150
+      }
+    },
+    {
+      "supplier": "PACIFIC-ASIA",
+      "arr_from": 7,
+      "arr_to": 12,
+      "delay_days": 2,
+      "id": "D6",
+      "announce_day": 6,
+      "type": "supplier_delay",
+      "message": {
+        "text": "Pacific Asia deliveries Day 7-12 delayed by 2 working days.",
+        "from": "Planning office",
+        "channel": "Email"
+      }
+    },
+    {
+      "id": "N26",
+      "announce_day": 7,
+      "type": "new_order",
+      "order": {
+        "id": "O0026",
+        "product": "PS510",
+        "qty": 360,
+        "received_day": 7,
+        "due": 10,
+        "rush": true,
+        "penalty": 1400
+      }
+    },
+    {
+      "id": "N27",
+      "announce_day": 7,
+      "type": "new_order",
+      "order": {
+        "id": "O0027",
+        "product": "MC310",
+        "qty": 240,
+        "received_day": 7,
+        "due": 15,
+        "rush": false,
+        "penalty": 250
+      }
+    },
+    {
+      "product": "GW300",
+      "effective_day": 13,
+      "remove": {
+        "material": "IC-WIFI"
+      },
+      "add": {
+        "material": "IC-WIFI2",
+        "qty": 1,
+        "station": "S1"
+      },
+      "id": "D7",
+      "announce_day": 7,
+      "type": "bom_change",
+      "message": {
+        "text": "ECN-77: GW300 replace IC-WIFI with IC-WIFI2 effective Day 13.",
+        "from": "Planning office",
+        "channel": "Email"
+      }
+    },
+    {
+      "id": "N28",
+      "announce_day": 8,
+      "type": "new_order",
+      "order": {
+        "id": "O0028",
+        "product": "RC500",
+        "qty": 140,
+        "received_day": 8,
+        "due": 18,
+        "rush": false,
+        "penalty": 150
+      }
+    },
+    {
+      "id": "N29",
+      "announce_day": 8,
+      "type": "new_order",
+      "order": {
+        "id": "O0029",
+        "product": "PM400",
+        "qty": 170,
+        "received_day": 8,
+        "due": 18,
+        "rush": false,
+        "penalty": 250
+      }
+    },
+    {
+      "id": "N30",
+      "announce_day": 9,
+      "type": "new_order",
+      "order": {
+        "id": "O0030",
+        "product": "GW300",
+        "qty": 190,
+        "received_day": 9,
+        "due": 20,
+        "rush": false,
+        "penalty": 250
+      }
+    },
+    {
+      "id": "N31",
+      "announce_day": 9,
+      "type": "new_order",
+      "order": {
+        "id": "O0031",
+        "product": "RC500",
+        "qty": 240,
+        "received_day": 9,
+        "due": 17,
+        "rush": false,
+        "penalty": 150
+      }
+    },
+    {
+      "id": "N32",
+      "announce_day": 10,
+      "type": "new_order",
+      "order": {
+        "id": "O0032",
+        "product": "SB100",
+        "qty": 230,
+        "received_day": 10,
+        "due": 19,
+        "rush": false,
+        "penalty": 300
+      }
+    },
+    {
+      "id": "N33",
+      "announce_day": 10,
+      "type": "new_order",
+      "order": {
+        "id": "O0033",
+        "product": "RC500",
+        "qty": 350,
+        "received_day": 10,
+        "due": 20,
+        "rush": false,
+        "penalty": 150
+      }
+    },
+    {
+      "material": "CONN-A",
+      "qty": 220,
+      "day": 10,
+      "id": "D10",
+      "announce_day": 10,
+      "type": "quality_hold",
+      "message": {
+        "text": "QA: 220 pcs CONN-A quarantined from stock today.",
+        "from": "Planning office",
+        "channel": "Email"
+      }
+    },
+    {
+      "id": "N34",
+      "announce_day": 11,
+      "type": "new_order",
+      "order": {
+        "id": "O0034",
+        "product": "SB100",
+        "qty": 410,
+        "received_day": 11,
+        "due": 19,
+        "rush": false,
+        "penalty": 150
+      }
+    },
+    {
+      "id": "N35",
+      "announce_day": 11,
+      "type": "new_order",
+      "order": {
+        "id": "O0035",
+        "product": "SM900",
+        "qty": 230,
+        "received_day": 11,
+        "due": 19,
+        "rush": false,
+        "penalty": 250
+      }
+    },
+    {
+      "id": "N36",
+      "announce_day": 12,
+      "type": "new_order",
+      "order": {
+        "id": "O0036",
+        "product": "SM900",
+        "qty": 340,
+        "received_day": 12,
+        "due": 22,
+        "rush": false,
+        "penalty": 300
+      }
+    },
+    {
+      "id": "N37",
+      "announce_day": 12,
+      "type": "new_order",
+      "order": {
+        "id": "O0037",
+        "product": "SB100",
+        "qty": 280,
+        "received_day": 12,
+        "due": 21,
+        "rush": false,
+        "penalty": 250
+      }
+    },
+    {
+      "id": "N38",
+      "announce_day": 13,
+      "type": "new_order",
+      "order": {
+        "id": "O0038",
+        "product": "PM400",
+        "qty": 300,
+        "received_day": 13,
+        "due": 24,
+        "rush": false,
+        "penalty": 150
+      }
+    },
+    {
+      "id": "N39",
+      "announce_day": 13,
+      "type": "new_order",
+      "order": {
+        "id": "O0039",
+        "product": "SA700",
+        "qty": 390,
+        "received_day": 13,
+        "due": 16,
+        "rush": true,
+        "penalty": 1400
+      }
+    },
+    {
+      "id": "N40",
+      "announce_day": 14,
+      "type": "new_order",
+      "order": {
+        "id": "O0040",
+        "product": "SM900",
+        "qty": 260,
+        "received_day": 14,
+        "due": 21,
+        "rush": false,
+        "penalty": 250
+      }
+    },
+    {
+      "id": "N41",
+      "announce_day": 14,
+      "type": "new_order",
+      "order": {
+        "id": "O0041",
+        "product": "LD200",
+        "qty": 130,
+        "received_day": 14,
+        "due": 24,
+        "rush": false,
+        "penalty": 300
+      }
+    },
+    {
+      "station": "S5",
+      "product": null,
+      "scrap": 0.07,
+      "days": [
+        14,
+        15,
+        16
+      ],
+      "id": "D14",
+      "announce_day": 14,
+      "type": "yield_drop",
+      "message": {
+        "text": "S5 test scrap 7% for all products Day 14-16.",
+        "from": "Planning office",
+        "channel": "Email"
+      }
+    },
+    {
+      "id": "N42",
+      "announce_day": 15,
+      "type": "new_order",
+      "order": {
+        "id": "O0042",
+        "product": "CB800",
+        "qty": 140,
+        "received_day": 15,
+        "due": 23,
+        "rush": false,
+        "penalty": 150
+      }
+    },
+    {
+      "id": "N43",
+      "announce_day": 15,
+      "type": "new_order",
+      "order": {
+        "id": "O0043",
+        "product": "SB100",
+        "qty": 400,
+        "received_day": 15,
+        "due": 26,
+        "rush": false,
+        "penalty": 200
+      }
+    },
+    {
+      "id": "N44",
+      "announce_day": 16,
+      "type": "new_order",
+      "order": {
+        "id": "O0044",
+        "product": "MC310",
+        "qty": 300,
+        "received_day": 16,
+        "due": 23,
+        "rush": false,
+        "penalty": 200
+      }
+    },
+    {
+      "id": "N45",
+      "announce_day": 16,
+      "type": "new_order",
+      "order": {
+        "id": "O0045",
+        "product": "PM400",
+        "qty": 340,
+        "received_day": 16,
+        "due": 26,
+        "rush": false,
+        "penalty": 250
+      }
+    },
+    {
+      "id": "N46",
+      "announce_day": 17,
+      "type": "new_order",
+      "order": {
+        "id": "O0046",
+        "product": "CB800",
+        "qty": 390,
+        "received_day": 17,
+        "due": 24,
+        "rush": false,
+        "penalty": 150
+      }
+    },
+    {
+      "id": "N47",
+      "announce_day": 17,
+      "type": "new_order",
+      "order": {
+        "id": "O0047",
+        "product": "LD200",
+        "qty": 170,
+        "received_day": 17,
+        "due": 25,
+        "rush": false,
+        "penalty": 150
+      }
+    },
+    {
+      "id": "N48",
+      "announce_day": 18,
+      "type": "new_order",
+      "order": {
+        "id": "O0048",
+        "product": "SB100",
+        "qty": 290,
+        "received_day": 18,
+        "due": 28,
+        "rush": false,
+        "penalty": 300
+      }
+    },
+    {
+      "id": "N49",
+      "announce_day": 18,
+      "type": "new_order",
+      "order": {
+        "id": "O0049",
+        "product": "PM400",
+        "qty": 200,
+        "received_day": 18,
+        "due": 28,
+        "rush": false,
+        "penalty": 250
+      }
+    },
+    {
+      "id": "N50",
+      "announce_day": 19,
+      "type": "new_order",
+      "order": {
+        "id": "O0050",
+        "product": "SA700",
+        "qty": 340,
+        "received_day": 19,
+        "due": 28,
+        "rush": false,
+        "penalty": 250
+      }
+    },
+    {
+      "id": "N51",
+      "announce_day": 19,
+      "type": "new_order",
+      "order": {
+        "id": "O0051",
+        "product": "SB100",
+        "qty": 290,
+        "received_day": 19,
+        "due": 29,
+        "rush": false,
+        "penalty": 250
+      }
+    },
+    {
+      "id": "N52",
+      "announce_day": 20,
+      "type": "new_order",
+      "order": {
+        "id": "O0052",
+        "product": "MC310",
+        "qty": 140,
+        "received_day": 20,
+        "due": 23,
+        "rush": true,
+        "penalty": 1400
+      }
+    },
+    {
+      "id": "N53",
+      "announce_day": 20,
+      "type": "new_order",
+      "order": {
+        "id": "O0053",
+        "product": "SM900",
+        "qty": 390,
+        "received_day": 20,
+        "due": 31,
+        "rush": false,
+        "penalty": 200
+      }
+    },
+    {
+      "id": "N54",
+      "announce_day": 21,
+      "type": "new_order",
+      "order": {
+        "id": "O0054",
+        "product": "SB100",
+        "qty": 200,
+        "received_day": 21,
+        "due": 32,
+        "rush": false,
+        "penalty": 300
+      }
+    },
+    {
+      "id": "N55",
+      "announce_day": 21,
+      "type": "new_order",
+      "order": {
+        "id": "O0055",
+        "product": "PS510",
+        "qty": 260,
+        "received_day": 21,
+        "due": 31,
+        "rush": false,
+        "penalty": 250
+      }
+    },
+    {
+      "id": "N56",
+      "announce_day": 22,
+      "type": "new_order",
+      "order": {
+        "id": "O0056",
+        "product": "SM900",
+        "qty": 270,
+        "received_day": 22,
+        "due": 29,
+        "rush": false,
+        "penalty": 150
+      }
+    },
+    {
+      "id": "N57",
+      "announce_day": 22,
+      "type": "new_order",
+      "order": {
+        "id": "O0057",
+        "product": "PM400",
+        "qty": 430,
+        "received_day": 22,
+        "due": 31,
+        "rush": false,
+        "penalty": 200
+      }
+    }
+  ],
+  "calendar": {}
+}

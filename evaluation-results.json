@@ -1,0 +1,221 @@
+[
+  {
+    "baseline": {
+      "scenario": "practice1",
+      "day": 26,
+      "total_cost": 60669.2,
+      "cost": {
+        "late_penalty": 59050.0,
+        "overtime": 0.0,
+        "expedite": 0.0,
+        "holding": 1619.2,
+        "waste": 0.0,
+        "obsolete": 0
+      },
+      "kpi": {
+        "orders_total": 64,
+        "orders_done": 41,
+        "on_time": 21,
+        "late_days": 81,
+        "shortage_events": 18,
+        "shortage_units": 2711,
+        "idle_minutes_lost": 0,
+        "on_time_pct": 32.8,
+        "open_orders": 23
+      }
+    },
+    "planner": {
+      "scenario": "practice1",
+      "day": 26,
+      "total_cost": 53199.03,
+      "cost": {
+        "late_penalty": 8550.0,
+        "overtime": 0.0,
+        "expedite": 42935.0,
+        "holding": 1714.03,
+        "waste": 0.0,
+        "obsolete": 0
+      },
+      "kpi": {
+        "orders_total": 64,
+        "orders_done": 62,
+        "on_time": 48,
+        "late_days": 41,
+        "shortage_events": 0,
+        "shortage_units": 0,
+        "idle_minutes_lost": 0,
+        "on_time_pct": 75.0,
+        "open_orders": 2
+      },
+      "parse_correct": 13,
+      "parse_total": 14,
+      "discrepancies": [
+        {
+          "event": "E046",
+          "expected": "breakdown",
+          "extracted": {
+            "id": "M0004",
+            "day": 6,
+            "text": "S2 reflow oven: heater zone 3 fault overnight. Technician thinks about 2 days, waiting for spare part from supplier. Will update. Oven is DOWN.",
+            "type": "breakdown",
+            "confidence": "estimate",
+            "station": "S2",
+            "first": 6,
+            "end": 7,
+            "fraction": 1
+          }
+        }
+      ],
+      "replan_p50_ms": 36.3,
+      "replan_p95_ms": 50.0,
+      "replan_max_ms": 58.7,
+      "simulator_cut_runs": 20
+    }
+  },
+  {
+    "baseline": {
+      "scenario": "practice2",
+      "day": 26,
+      "total_cost": 63309.82,
+      "cost": {
+        "late_penalty": 62250.0,
+        "overtime": 0.0,
+        "expedite": 0.0,
+        "holding": 1059.82,
+        "waste": 0.0,
+        "obsolete": 0
+      },
+      "kpi": {
+        "orders_total": 62,
+        "orders_done": 48,
+        "on_time": 38,
+        "late_days": 37,
+        "shortage_events": 2,
+        "shortage_units": 153,
+        "idle_minutes_lost": 0,
+        "on_time_pct": 61.3,
+        "open_orders": 14
+      }
+    },
+    "planner": {
+      "scenario": "practice2",
+      "day": 26,
+      "total_cost": 32152.46,
+      "cost": {
+        "late_penalty": 2600.0,
+        "overtime": 330.0,
+        "expedite": 27569.0,
+        "holding": 1653.46,
+        "waste": 0.0,
+        "obsolete": 0
+      },
+      "kpi": {
+        "orders_total": 62,
+        "orders_done": 58,
+        "on_time": 54,
+        "late_days": 5,
+        "shortage_events": 0,
+        "shortage_units": 0,
+        "idle_minutes_lost": 0,
+        "on_time_pct": 87.1,
+        "open_orders": 4
+      },
+      "parse_correct": 18,
+      "parse_total": 19,
+      "discrepancies": [
+        {
+          "event": "E044",
+          "expected": "breakdown",
+          "extracted": {
+            "id": "M0002",
+            "day": 6,
+            "text": "S2 reflow oven: heater zone 3 fault overnight. Technician thinks about 2 days, waiting for spare part from supplier. Will update. Oven is DOWN.",
+            "type": "breakdown",
+            "confidence": "estimate",
+            "station": "S2",
+            "first": 6,
+            "end": 7,
+            "fraction": 1
+          }
+        }
+      ],
+      "replan_p50_ms": 23.2,
+      "replan_p95_ms": 36.9,
+      "replan_max_ms": 37.1,
+      "simulator_cut_runs": 9
+    }
+  },
+  {
+    "baseline": {
+      "scenario": "Kenari stress test (seed 603)",
+      "day": 26,
+      "total_cost": 63121.08,
+      "cost": {
+        "late_penalty": 61550.0,
+        "overtime": 0.0,
+        "expedite": 0.0,
+        "holding": 1571.08,
+        "waste": 0.0,
+        "obsolete": 0
+      },
+      "kpi": {
+        "orders_total": 64,
+        "orders_done": 42,
+        "on_time": 19,
+        "late_days": 94,
+        "shortage_events": 16,
+        "shortage_units": 2670,
+        "idle_minutes_lost": 0,
+        "on_time_pct": 29.7,
+        "open_orders": 22
+      }
+    },
+    "planner": {
+      "scenario": "Kenari stress test (seed 603)",
+      "day": 26,
+      "total_cost": 49137.7,
+      "cost": {
+        "late_penalty": 10150.0,
+        "overtime": 0.0,
+        "expedite": 37369.0,
+        "holding": 1618.7,
+        "waste": 0.0,
+        "obsolete": 0
+      },
+      "kpi": {
+        "orders_total": 64,
+        "orders_done": 62,
+        "on_time": 47,
+        "late_days": 45,
+        "shortage_events": 0,
+        "shortage_units": 0,
+        "idle_minutes_lost": 0,
+        "on_time_pct": 73.4,
+        "open_orders": 2
+      },
+      "parse_correct": 15,
+      "parse_total": 16,
+      "discrepancies": [
+        {
+          "event": "E046",
+          "expected": "breakdown",
+          "extracted": {
+            "id": "M0006",
+            "day": 6,
+            "text": "S2 reflow oven: heater zone 3 fault overnight. Technician thinks about 2 days, waiting for spare part from supplier. Will update. Oven is DOWN.",
+            "type": "breakdown",
+            "confidence": "estimate",
+            "station": "S2",
+            "first": 6,
+            "end": 7,
+            "fraction": 1
+          }
+        }
+      ],
+      "replan_p50_ms": 37.9,
+      "replan_p95_ms": 62.1,
+      "replan_max_ms": 66.5,
+      "simulator_cut_runs": 13
+    }
+  }
+]

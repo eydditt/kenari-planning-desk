@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kenari Planning Desk</title>
+<link rel="stylesheet" href="/desk.css">
+<script src="/desk.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="mark" aria-hidden="true">K</span><div>Kenari Electronics<small>Production planning desk</small></div></div><span id="connection" role="status">Connecting</span></header>
+<main>
+<form id="login" hidden><label for="token">Access token</label><input id="token" type="password" required autocomplete="off"><button>Connect</button></form>
+<p id="error" class="notice error" role="alert" hidden></p>
+<section id="desk" hidden>
+<div class="heading"><div><p class="eyebrow" id="scenario"></p><h1 id="day">Daily plan</h1><p id="summary"></p></div>
+<div class="actions"><button id="refresh" class="secondary">Refresh</button><button id="preview">Validate plan</button></div></div>
+<div id="metrics" class="metrics" aria-label="Performance summary"></div>
+<section id="practice" class="panel toolbar" hidden aria-label="Practice controls"><strong>Practice controls</strong>
+<button data-demo="outage" class="secondary">Inject S2 outage</button><button data-demo="rush" class="secondary">Inject rush order</button>
+<button data-demo="hold" class="secondary">Inject stock hold</button>
+<button data-scenario="practice1.json" class="secondary">Reset to practice 1</button><button data-scenario="practice2.json" class="secondary">Reset to practice 2</button>
+</section>
+<section id="review" class="panel review" hidden aria-labelledby="review-title">
+<h2 id="review-title">Approve validated plan</h2><div id="preflight"></div>
+<label id="cut-label" hidden><input type="checkbox" id="cut-confirm"> I acknowledge the simulator’s constrained runs.</label>
+<div class="actions"><button id="approve">Approve and submit</button><button id="cancel" class="secondary">Close</button></div>
+</section>
+<nav id="tabs" aria-label="Planner views">
+<button data-panel="overview" aria-current="page">Overview</button>
+<button data-panel="materials">Materials</button><button data-panel="orders">Job queue</button>
+<button data-panel="machines">Stations</button><button data-panel="changes">Changes &amp; inbox</button>
+</nav>
+<section id="overview" class="view">
+<div class="panel"><h2>Approval and risk</h2><ul id="flags"></ul></div>
+<div class="panel"><h2>Production plan for today</h2><div id="runs"></div></div>
+<div class="panel"><h2>Tomorrow’s projected runs</h2><div id="tomorrow"></div></div>
+<div class="panel"><h2>Replenishment decisions</h2><div id="purchases"></div></div>
+</section>
+<section id="materials" class="view" hidden><div class="panel"><div class="section-head"><div><h2>Material requirements</h2>
+<p>Balances show projected stock before proposed purchases. Expand a material to see demand and purchase orders.</p></div>
+<label>Filter materials <input id="material-search" type="search" placeholder="e.g. IC-WIFI"></label></div><div id="material-table"></div></div></section>
+<section id="orders" class="view" hidden><div class="panel"><h2>Open order queue</h2><div id="order-table"></div></div></section>
+<section id="machines" class="view" hidden><div class="panel"><h2>Station availability</h2><p>Future capacity is estimated from the latest breakdown messages.</p><div id="station-table"></div></div></section>
+<section id="changes" class="view" hidden><div class="panel"><h2>Today’s inbox</h2><div id="inbox"></div></div>
+<div class="panel"><h2>Before and after</h2><p id="compare-label"></p><div id="diff"></div></div></section>
+</section>
+</main>
+</body>
+</html>
