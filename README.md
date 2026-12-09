@@ -1,4 +1,4 @@
-# Capstone 3 · Kenari Planning Desk
+Kenari Planning Desk
 
 A planning desk for Kenari Electronics, a fictional electronics manufacturer. It turns the simulator briefing and inbox into a rolling production and purchasing plan, presents the trade-offs to a planner and submits a validated plan after approval.
 
